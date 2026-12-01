@@ -13,7 +13,7 @@ namespace AutoWalkAround
     {
         public const string GUID = "felih.AutoWalkAround";
         public const string NAME = "Auto Walk Around";
-        public const string VERSION = "1.0.4";
+        public const string VERSION = "1.0.5";
 
         internal static ManualLogSource Log;
         internal static ConfigEntry<bool> Enabled;

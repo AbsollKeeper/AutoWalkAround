@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.5
+
+- New icon. / Ícone novo.
+- Author is now Absoll, and the GitHub links moved to github.com/AbsollKeeper (the old ones still redirect). / O autor agora é Absoll, e os links do GitHub foram para github.com/AbsollKeeper (os antigos ainda redirecionam).
+- No changes in the game. / Nada muda no jogo.
+
 ## 1.0.4
 - Smarter jumps: it measures how tall the obstacle is and jumps only when it's taller than a step and up to `MaxJumpHeight` (1.1 m), there's room above it and ground to land on behind it (not a drop or deep water), and going around would take a wide turn. It never jumps over creatures, and keeps going straight while in the air. New option `MaxJumpHeight`.
 - Pulos mais espertos: mede a altura do obstáculo e só pula quando ele é mais alto que um degrau e até `MaxJumpHeight` (1,1 m), há espaço em cima e chão para pousar do outro lado (sem barranco nem água funda), e contornar exigiria uma virada grande. Nunca pula por cima de criaturas e segue reto enquanto está no ar. Nova opção `MaxJumpHeight`.
